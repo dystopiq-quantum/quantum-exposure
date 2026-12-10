@@ -1,0 +1,18 @@
+{
+  "name": "@dystopiq/quantum-exposure",
+  "version": "0.1.0",
+  "private": true,
+  "description": "EVM RPC block scanner that counts addresses with exposed secp256k1 public keys and measures their current native balance.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "quantum-exposure": "./src/scan.mjs"
+  },
+  "scripts": {
+    "scan": "node src/scan.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
