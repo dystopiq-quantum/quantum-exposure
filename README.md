@@ -1,5 +1,7 @@
 # quantum-exposure
 
+[![CI](https://github.com/dystopiq-quantum/quantum-exposure/actions/workflows/ci.yml/badge.svg)](https://github.com/dystopiq-quantum/quantum-exposure/actions/workflows/ci.yml)
+
 Reproducible EVM RPC scanner that counts externally owned accounts (EOAs) whose secp256k1 public keys have been exposed on-chain by sending at least one transaction, and sums their current native balance.
 
 Part of [Dystopiq](https://github.com/dystopiq-quantum/dystopiq).
